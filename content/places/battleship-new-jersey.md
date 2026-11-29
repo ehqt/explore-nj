@@ -55,6 +55,12 @@ sources:
     url: https://www.cbsnews.com/philadelphia/news/battleship-new-jersey-returns-camden-dry-docking-philadelphia-navy-yard/
     accessed: 2026-11-23
     archive_url: https://web.archive.org/web/20240717200406/https://www.cbsnews.com/philadelphia/news/battleship-new-jersey-returns-camden-dry-docking-philadelphia-navy-yard/
+  - id: danfs
+    title: "New Jersey II (BB-62), Dictionary of American Naval Fighting Ships"
+    publisher: Naval History and Heritage Command
+    url: https://www.history.navy.mil/research/histories/ship-histories/danfs/n/new-jersey-ii.html
+    accessed: 2026-11-29
+    archive_url: https://web.archive.org/web/20251208191235/https://www.history.navy.mil/research/histories/ship-histories/danfs/n/new-jersey-ii.html
 review:
   - stage: drafted
     date: 2026-11-23
@@ -66,12 +72,12 @@ review:
   - stage: second-pass
     date: 2026-11-23
     by: Claude (separate verifier session)
-    note: "Round 1: commissioning dates, battle stars, Halsey, Beirut, the Gulf and decommissioning all match the 2004 nomination; the 1999-2001 museum history and the 2024 dry dock are dated and sourced; pin on the ship's outline with Camden listed explicitly; photo confirmed. Fixed: \"most decorated\" was credited to the museum and the nomination as if independent, but the nomination was written for the commission campaigning for the ship, so that is now said; two close paraphrases. Round 2: \"the museum's curator\" and \"scraped\" were unsourced; now \"a curator, Scott Kodger\" and \"cleared\"."
+    note: "Round 1: commissioning dates, battle stars, Halsey, Beirut, the Gulf and decommissioning all match the 2004 nomination; the 1999-2001 museum history and the 2024 dry dock are dated and sourced; pin on the ship's outline with Camden listed explicitly; photo confirmed. Fixed: \"most decorated\" was credited to the museum and the nomination as if independent, but the nomination was written for the commission campaigning for the ship, so that is now said; two close paraphrases. Round 2: \"the museum's curator\" and \"scraped\" were unsourced; now \"a curator, Scott Kodger\" and \"cleared\". Added 2026-11-29 at Eric's request: the Navy's DANFS history (live page 404; read from its December 2025 archive), which gives two Vietnam battle stars against the nomination's three; both are now stated, and the rest of the paragraph matches DANFS, whose text stops in 1969."
 ---
 
 The USS New Jersey (BB-62) is an Iowa-class battleship that floats on the Delaware River beside Camden's waterfront, where it serves as the Battleship New Jersey Museum and Memorial. The Philadelphia Navy Yard, across the river, built the ship. Carolyn Edison, wife of New Jersey Governor Charles Edison, christened it at its launch on December 7, 1942, one year to the day after the attack on Pearl Harbor, and it was commissioned on May 23, 1943. [@nrhp-nomination] [@bnj-history] [@bnj-visit]
 
-In the Pacific during World War II, the ship earned nine battle stars and carried Admiral William F. "Bull" Halsey Jr., commander of the Third Fleet and a native of Elizabeth, New Jersey, along with his staff. After its first decommissioning, at Bayonne in 1948, the Navy recommissioned it three times: in November 1950 for the Korean War, which earned it four more battle stars; in April 1968 for duty off Vietnam, which brought three more; and in December 1982, with President Ronald Reagan giving the address. In that final stint it stayed off Beirut, Lebanon, from September 1983 to April 1984 to protect U.S. Marines, and it was on duty in the Persian Gulf in December 1989. Its last decommissioning came on February 8, 1991, at Long Beach, California. [@nrhp-nomination]
+In the Pacific during World War II, the ship earned nine battle stars and carried Admiral William F. "Bull" Halsey Jr., commander of the Third Fleet and a native of Elizabeth, New Jersey, along with his staff. After its first decommissioning, at Bayonne in 1948, the Navy recommissioned it three times: in November 1950 for the Korean War, which earned it four more battle stars; in April 1968 for duty off Vietnam, which brought three more by the nomination's count (the Navy's ship history says two); and in December 1982, with President Ronald Reagan giving the address. In that final stint it stayed off Beirut, Lebanon, from September 1983 to April 1984 to protect U.S. Marines, and it was on duty in the Persian Gulf in December 1989. Its last decommissioning came on February 8, 1991, at Long Beach, California. [@nrhp-nomination] [@danfs]
 
 Congress cleared the Navy in 1999 to turn the ship into a museum, as long as it was moored in New Jersey's territorial waters, the museum's history says. Two groups vied to take it: one wanted it in northern New Jersey near New York City, the other in Camden. In January 2000 the Navy accepted the application of the Camden group, the Home Port Alliance. The ship opened as a museum and memorial in October 2001 and was listed on the National Register of Historic Places on September 17, 2004. [@bnj-history] [@nrhp-nomination]
 
