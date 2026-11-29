@@ -164,14 +164,14 @@ Eric asked on 2026-11-22 to add two rail layers to Explore NJ, going through the
 - Which railroad built which segment is a historical claim, so each segment's attribution needs a source like any other fact; segments that can't be sourced are drawn in a neutral "unattributed" style rather than guessed.
 - The usual geometry rules apply: WGS84, simplified with mapshaper, documented in `content/geometry/README.md`, inside the payload budget.
 
-**Open questions for Eric**
-1. Is a layer toggle acceptable? v1 has no toggles; this would be the first.
-2. Should "Then" be one era (the eve of the 1976 Conrail merger) or show change over time? One era is far simpler and is the proposal here.
-3. How far into abandoned lines should it go: only lines a newcomer can still see traces of (rail trails, surviving stations), or every documented one?
-4. Who exports the OpenStreetMap data? Claude's workspace can't reach OpenStreetMap, so Eric would download it (Claude can prepare the exact query).
+**Decisions (with Eric, 2026-11-29)**
+1. Layer toggle: yes. The Railroads toggle is the map's first layer toggle, off by default.
+2. "Then" view: one era, the eve of the 1976 Conrail merger.
+3. Abandoned lines: only lines a newcomer can still see traces of (rail trails, surviving stations, visible rights-of-way), not every documented one.
+4. OpenStreetMap export: Eric runs it; Claude prepares the exact query.
 
 **Build order**
-1. Approve this section (answering the open questions).
+1. ~~Approve this section~~ (done 2026-11-29).
 2. Content pilot: one railroad feature (suggested: DL&W, whose lines include the Montclair-Boonton and Morris & Essex) plus the "Who runs" topic, through the full pipeline.
 3. Geometry and the toggle UI.
 4. Remaining railroads in one batch.
