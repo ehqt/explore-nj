@@ -83,6 +83,9 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: every date and figure matches the 1972 nomination's typescript (checked against the page scans); \"only one still standing\" and \"only major structure\" are attributed; the 1899/1902 and 1917/1902 conflicts are each attributed; pin and photo confirmed. Fixed: the entry stated as fact that Hessians were quartered in the barracks during the attack, but the association says they only stayed there briefly before the battle and that loyalist refugees were believed to be inside, so both accounts are now given, along with the summary; two close paraphrases. A museum article saying an enslaved man \"could have possibly worked\" at the barracks hospital was left out as too speculative. Round 2: pass."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
 ---
 
 The Old Barracks is a stone building in downtown Trenton, around the corner from the New Jersey State House. The colony of New Jersey put it up in 1758, during the French and Indian War, to give British soldiers somewhere to spend the winter months. According to the museum that runs it, residents had petitioned against being made to quarter soldiers in their own houses, and the barracks was the colony's answer; a 2020 state report likewise says it was built to house soldiers "outside of residents' homes." [@oba-hours] [@oba-legacy] [@nj-site-assessment]

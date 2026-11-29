@@ -79,6 +79,9 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: pass. Construction, lens, lighting changes, decommissioning, register dates and the museum's restoration match the nomination, museum, Coast Guard and NPS pages; Meade's and Bache's roles, the jetty counts and the visibility figures are each attributed; \"tallest\" is attributed beside the NPS 169 and 172 ft figures; pin and photo confirmed. Optional fixes applied: the museum and state are not independent on \"tallest\", the nightly lighting is \"for people to enjoy its beauty\", the Coast Guard page and the 2007 oil-house exhibit are dated. Round 2: \"the state park service that owns the site\" was not supported in the present tense; now the state \"leased the site to the museum's operator in 1996\"."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
 ---
 
 Absecon Lighthouse stands at the northern end of Absecon Island, in Atlantic City. The 1970 National Register nomination describes a round tower of iron and brick, 27 feet across at its base, rising 171 feet above the ground, with an iron spiral staircase running up to the lens. The museum says the tower has 240 steps in all, 228 of them open to visitors as far as the watch room. [@nrhp-nomination] [@museum-about]

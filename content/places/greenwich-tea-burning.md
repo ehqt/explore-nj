@@ -73,6 +73,10 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: the tea burning, the tea's arrival and storage, the participants, the founding, the five-towns claim and the monument match the county, township and both nominations, with each conflicting account attributed; the Underground Railroad and slavery passages follow the 2024 nomination and keep its hedges on oral history; pin on the monument; photo confirmed. Fixed: 1786 is the Manumission Act's date, not when Springtown's lots began selling; the 1711 Browne inventory also lists an enslaved \"Indian boy\"; the Tubman sentence overstated the disagreement; an outdated museum name; three close paraphrases. Round 2: \"That same day\" lost its referent after a cut; now dated December 22."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
+    note: "Approved without outside review; relies on the 1971 and 2024 National Register nominations, Cumberland County, Greenwich Township and the Cumberland County Historical Society."
 ---
 
 Greenwich is a small Cumberland County village strung along Ye Greate Street, which runs from the Cohansey River north to Othello, also called Upper Greenwich or Head of Greenwich. On the night of Thursday, December 22, 1774, men disguised as Native Americans took a hidden cargo of tea out of a cellar here and burned it. The county and a 2024 National Register nomination put the group at about forty "young Whigs" and the fire in a field next to the house; a 1971 nomination instead says thirty-five people took part and carried the chests to the village square. In his diary the next day, Philip Vickers Fithian wrote that "many are glad the Tea is destroyed, but almost all disapprove the Manner of the destruction." [@township-history] [@county-tea] [@nrhp-2024] [@nrhp-1972]

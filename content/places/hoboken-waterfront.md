@@ -114,6 +114,9 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: the terminal's National Register facts and the immigrant-station quote from the 2005 documentation, the ferry dates, the 2019 city claims (dated), the baseball dispute (city 2019, MLB.com and Thorn's 2017 SABR article, each attributed), the Sinatra facts and the film-location conflict all check out; pin on the terminal; photo confirmed. Fixed: the clock tower's removal date conflicts between NJ Transit (about 1950) and the 2005 documentation (about 1955), now both given; \"once included\" implied the Pullman/Immigrant Station building is gone; the Maritime Park detour advice was not in the source; three close paraphrases. Round 2: the immigrant station's present tense rested on a 2005 document and is now dated; \"dockside\" was unsourced."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
 ---
 
 Hoboken Terminal, listed on the National Register as the Erie-Lackawanna Railroad Terminal at Hoboken, stands on the Hudson River at the foot of Hudson Place. The Delaware, Lackawanna & Western Railroad built it in 1907 as a combined rail and ferry station, replacing a timber-frame building from 1886 that burned on August 7, 1905. Kenneth Murchison was the architect, and the railroad's chief engineer, Lincoln Bush, designed the train shed. Except for one building and nearly all of the train shed, which are on land, the complex sits on a concrete platform carried by yellow pine piles driven into the riverbed, and its outside is clad in stamped copper or galvanized metal. The terminal was listed on the National Register of Historic Places on July 24, 1973. [@nrhp-nomination] [@nrhp-record]

@@ -64,6 +64,10 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: the disaster, the 36 dead (society and 2022 Joint Base article), the nomination's differing \"Thirty-six passengers\" wording, the conflicting hangar dimensions, the airship history and the 1968 landmark date are all attributed and match the sources; open_to_public false with no Worth a visit section is right for an active base whose tour site is offline; pin inside Hangar No. 1; public-domain Navy photo. Fixed: the society's list marks 35 people and its tally adds the 36th; three close paraphrases of the nomination. Round 2: \"by the late 1920s\" shifted the timing, and \"stopped nowhere else\" turned the nomination's \"stopping place\" into a false absolute; that clause was dropped."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
+    note: "Approved with open_to_public false while the historical society's tour site is offline."
 ---
 
 On May 6, 1937, the German passenger airship Hindenburg was destroyed by fire at Naval Air Station Lakehurst, in Ocean County. A 1975 National Historic Landmark nomination says the ship "burst into flames while landing at Lakehurst." The Navy Lakehurst Historical Society gives the ship's length as 803.8 feet and calls it "the largest aircraft ever to fly." In a 2022 Joint Base article, Carl Jablonski, the society's president, said the airship had flown to the United States from Frankfurt "successfully 10 times in 1936," and that the accident happened on its first trip of 1937. [@nlhs-hindenburg] [@nhl-nomination] [@jbmdl-2022]

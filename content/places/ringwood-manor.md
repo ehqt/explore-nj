@@ -85,6 +85,10 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: the ironworks history, Erskine, the Cooper and Hewitt years and the landmark date match the nomination and the society's pages; conflicting dates, room counts, acreage and gift years are each attributed; the Ramapough passage follows the 2017 EPA plan and draws no link to the manor; pin and photo confirmed. Fixed: three phrases (\"Ramapo Mountains\", \"central part\", \"more than two hundred\") were on no cited page; \"apparently\" was dropped from the 1739 forge; the 30 tons were for a Fort Montgomery boom; the Superfund paragraph softened the EPA's wording on Ford and left out the borough's 1972-76 landfill; the tour season conflicted with the society's August-to-November 2026 schedule; cut to 873 words. Round 2: pass. The FAQ's Christmas dates appear only on the live page, read 2026-11-23, not on the archived copy."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
+    note: "Approved without outside review; relies on the National Historic Landmark nomination, the North Jersey Highlands Historical Society, and the EPA's site page and 2017 community involvement plan."
 ---
 
 Ringwood Manor is a rambling house in Ringwood Borough, Passaic County, near the New York line. The state parks department says a series of ironmasters lived here for nearly 200 years. The North Jersey Highlands Historical Society, the manor's friends group, says the area had what colonial ironmaking needed: veins of magnetite ore, timber for charcoal and water to drive machinery. [@dep-park] [@nhl-nomination] [@nps-nhl-list] [@rm-history] [@rm-faq]

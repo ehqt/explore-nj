@@ -78,6 +78,9 @@ review:
     date: 2026-11-28
     by: Claude (separate verifier session)
     note: "Round 1: route, construction, the Irish workers and cholera deaths, coal traffic, decline, closing, the water supply and the trail all match the park, Commission, Water Supply Authority, Canal Society, nomination and NRT sources; every conflict (start of digging, deaths, peak year, takeover year, length) is attributed; pin at Kingston Lock; photo confirmed. Fixed: 1,243 words cut to about 860; water figures dated; the NRT database is hosted by American Trails, not a federal agency; the boating details dated; close paraphrases of the Commission and park pages; \"formally\" unsourced. Round 2: pass; the Canal Society figure is now dated to its August 2026 archive."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
 ---
 
 The Delaware and Raritan Canal cuts across the narrow middle of New Jersey. Its main line ran 44 miles from Bordentown, on the Delaware River, to New Brunswick, on the Raritan River (the Water Supply Authority gives 43 miles). A 22-mile feeder, dug alongside the Delaware from Bulls Island in Hunterdon County south to Trenton, supplied the main line with water. The Canal Commission describes the two together as tracing "a large meandering letter 'Y'" across the state. [@dep-park] [@drcc-history] [@csnj] [@njwsa-raritan]

@@ -73,6 +73,9 @@ review:
     date: 2026-11-23
     by: Claude (separate verifier session)
     note: "Round 1: construction, design, lenses, the 1898 bivalve lens, Marconi and the end-of-service dates all match the nomination, the state and Coast Guard pages and the 1991 article; every first, brightest and most powerful claim is attributed; pin and photo confirmed. Fixed: the Coast Guard page was undated and its singular \"first Fresnel lens\" was reported as the plural claim; the brightest claim lacked dating; four close paraphrases; cut from about 930 to 825 words. Round 2: the shortened Statue of Liberty caveat no longer said why it mattered and dropped the source's hedge; \"handling\" messages overstated \"capable of\". Both fixed."
+  - stage: approved
+    date: 2026-11-29
+    by: Eric
 ---
 
 The Twin Lights, officially the Navesink Light Station, crown a hilltop in Highlands, Monmouth County, looking out over Sandy Hook and the Atlantic Ocean. A light station has stood on this spot since 1828, placed to guide ships in and out of New York Harbor. It was given two lights so that sailors would not mistake it for Sandy Hook Light, about five miles to the north, or for the Sandy Hook lightship. [@nhl-nomination]
